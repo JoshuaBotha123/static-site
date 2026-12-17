@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bootcamp Journey</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1f2937;
+      color: #fff;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    header h1 { margin: 0 0 8px; }
+
+    nav {
+      background: #111827;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 12px;
+      text-decoration: none;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 16px;
+    }
+
+    section {
+      background: #fff;
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 { color: #1a5fb4; margin-top: 0; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: #fff475;
+      padding: 16px;
+      border-radius: 4px;
+      box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.15);
+    }
+
+    footer {
+      text-align: center;
+      color: #777;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Bootcamp Journey</h1>
+    <p>A static website built with HTML and CSS, hosted on GitHub Pages.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#learned">What I've learned</a>
+    <a href="#projects">Projects</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About this site</h2>
+      <p>
+        This page tracks my progress through the HyperionDev Software Engineering bootcamp.
+        It's a static website: the same pre-built HTML and CSS is shown to every visitor,
+        with no server-side code.
+      </p>
+    </section>
+
+    <section id="learned">
+      <h2>What I've learned</h2>
+      <ul>
+        <li>Python fundamentals, data structures and object-oriented programming</li>
+        <li>Building web apps with Django (models, views, templates, forms)</li>
+        <li>Unit testing and debugging</li>
+        <li>Building and using REST APIs</li>
+        <li>Version control with Git and GitHub</li>
+        <li>Deploying static websites with GitHub Pages</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Sticky Notes</h3>
+          <p>A Django app to create, view, edit and delete notes.</p>
+        </div>
+        <div class="card">
+          <h3>Marketplace</h3>
+          <p>A Django eCommerce app with vendors, buyers, a cart and a REST API.</p>
+        </div>
+        <div class="card">
+          <h3>This website</h3>
+          <p>A static HTML and CSS page deployed with GitHub Pages.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Built with HTML &amp; CSS &middot; Hosted on GitHub Pages</footer>
+</body>
+</html>
